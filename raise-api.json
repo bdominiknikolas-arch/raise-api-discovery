@@ -1,7 +1,4 @@
 {
-  "service": "raise-backend",
-  "apiUrl": "https://whom-impressed-somehow-ent.trycloudflare.com",
-  "status": "online",
-  "version": 1,
-  "updatedAt": "2026-12-02T10:51:11.408Z"
+  "payload": "eyJzZXJ2aWNlIjoicmFpc2UtYmFja2VuZCIsImFwaVVybCI6Imh0dHBzOi8vYmxvZ2dpbmctaGFuZGxlcy1sYXB0b3BzLXByaW1hcmlseS50cnljbG91ZGZsYXJlLmNvbSIsInN0YXR1cyI6Im9ubGluZSIsInZlcnNpb24iOjEsImlzc3VlZEF0IjoiMjAyNi0xMi0wMlQxMToyNDo1Mi4zNDFaIiwiZXhwaXJlc0F0IjoiMjAyNi0xMi0wM1QxMToyNDo1Mi4zNDFaIn0",
+  "signature": "62RvPVGmoszsaKBv6YN8R9zksXKLDEbG3k2_o2zevlLbWDXFZF_cYWg2T9uQFW-_cYtvR_fTyO8KiMqMdFdzDg"
 }
