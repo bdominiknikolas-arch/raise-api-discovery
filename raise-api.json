@@ -1,7 +1,7 @@
 {
   "service": "raise-backend",
-  "apiUrl": "https://example.trycloudflare.com",
-  "status": "offline",
+  "apiUrl": "https://whom-impressed-somehow-ent.trycloudflare.com",
+  "status": "online",
   "version": 1,
-  "updatedAt": "2026-12-02T00:00:00Z"
+  "updatedAt": "2026-12-02T10:51:11.408Z"
 }
